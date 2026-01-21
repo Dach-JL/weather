@@ -1,0 +1,7 @@
+{
+  "name": "Weathrly - Advanced Glassmorphism Weather Dashboard",
+  "description": "A high-fidelity weather dashboard featuring dynamic themes, interactive charts, and Gemini-powered weather analysis. Built with React, Tailwind CSS, and Recharts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
